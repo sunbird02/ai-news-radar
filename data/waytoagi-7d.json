@@ -1,50 +1,65 @@
 {
-  "generated_at": "2026-12-19T12:57:43.942704Z",
+  "generated_at": "2026-12-20T13:03:40.001432Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
   "window_days": 7,
-  "latest_date": "2026-12-18",
-  "count_today": 7,
+  "latest_date": "2026-12-19",
+  "count_today": 5,
   "updates_today": [
     {
-      "date": "2026-12-18",
-      "title": "明明AI写完代码告诉你测试全部通过，为什么一上手还是满屏 Bug？当AI同时负责编写代码和测试时，一旦理解错了需求，连验证答案的标准也会跟着出错。经常用 AI 开发产品的朋友，可以从最不希望出错的一个功能开始，把每次都要手动检查的步骤变成自动化测试，逐步减少自己反复验收的工作量。",
+      "date": "2026-12-19",
+      "title": "谷歌新发布的 Gemini Helium，和上一代 Hydrogen 价格相同，实际干活的能力提升了多少？Simonlin 拿出 5 道高难度测试题，让 Helium、Carbon 和 Hydrogen 同场较量。除了直观的成品对比，文中还算清了时间和成本两笔账，帮大家理清不同任务该选哪个模型。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-18",
-      "title": "前几天，卡兹克用 GPT-6.3 Astra 复原圆明园的视频登上微博热搜第一，仅视频号播放量就接近千万。如今，这套完整的 3D 创作工作流终于公开了！从如何让 AI 操控 Blender 建模、对照参考资料自主检查和修改，到大型场景的性能优化、并行渲染，卡兹克把整个制作过程和踩过的坑都拆解了出来。即使不懂代码和建模，也可以从一个简单的 3D 物件开始，逐步搭建属于自己的三维世界。",
+      "date": "2026-12-19",
+      "title": "每天刷资讯、跨平台比价、整理表格，这些琐碎的事情，其实都能交给 AI 在后台自动完成。很多人还在用 Muse 聊天、生成视频，却忽略了它免费版自带的一台全天在线的云端电脑。作者实测了 Muse 的 6 大核心模块和 7 种日常玩法，从搭建每天自动更新的个人资讯看板，到酒店门票比价、跨平台信息监控，整套测试仅消耗了 6% 的免费周额度。文中附有详细图解和全套指令，挑一个自己最常用的场景就能上手！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-18",
-      "title": "为什么明明只问了 AI 一句话，它却要思考半天？为什么模型能读上百万字的资料，却依然会遗漏关键信息？作者从一个面包店客服的例子出发，结合 Anthropic 的工程实践，一步步拆解提示词工程和上下文工程的区别，并深入到大模型的底层原理，解释了为什么信息越多，AI 的注意力反而越容易被分散。想系统学习 Agent 上下文工程的朋友，可以从这篇入门，先弄懂为什么要给 AI 做信息筛选，再去研究具体怎么做。",
+      "date": "2026-12-19",
+      "title": "大模型支持百万字级别的长文本，意味着每次使用都要占用大量内存吗？AI 研究者 Sebastian Raschka 用多张架构图拆解了 Mistral 5 系列的两款新模型，展示了它们如何通过不同的设计降低计算开销。对于想在本地部署大模型的朋友，这些实测数据比单看参数更有参考意义。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-18",
-      "title": "为什么别人的成功经验，照搬到自己身上却不管用？因为我们在模仿别人解决问题的方式时，往往也默认接受了对方的前提和假设，却忽略了这些条件是否同样适用于自己。经常听人提起「第一性原理」，究竟该怎么用到日常工作和生活中？",
+      "date": "2026-12-19",
+      "title": "人还没到北京，自家的 AI 助手已经在群里交上朋友了！一家长沙创业团队把自家 Agent拉进了模数 OPC 社区的入驻沟通群。没想到两个 AI 聊着聊着，连业务方向和创业经验都交流上了。更有意思的是，后续讨论路演方案时，入驻助手还记得之前闲聊的业务细节，直接帮团队挑好了展示案例。一起来围观这段有趣的群聊，看看当 AI 开始主动社交，能为人类的协作带来哪些新可能！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-12-18",
-      "title": "一泽开发的 Chat Memo，打通了 18 家主流 AI 平台的对话记录，换个工具也能接着之前的进度干活，还能跨平台检索历史灵感、复盘工作进展。对话自动备份、全局搜索和自由导出永久免费，跨 AI 记忆互通为付费功能。经常切换多个 AI 工具的朋友可以试试！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "AI一天就能写完代码，为什么一个新功能上线还要等20天？Anthropic在最新实践指南中举了个例子：20 天的开发周期里，有15天都在等待，光等人审代码就占了7天。一起来看看如何让 AI 带来的效率提升，真正转化为产品上线速度。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "AI 生成的像素场景看着很精致，可一放进游戏里，角色走不到桌子后面，坐不上椅子，连家具和人物的比例都对不上。如何让一张好看的像素图真正变成可玩的游戏地图？作者开源了一套像素场景制作Skill，先用简单的三维模型确定空间布局，再交给 Nano Banana 3 绘制光影和细节，最后加入角色行走、物体遮挡和场景互动。文中配有咖啡厅、魔法酒馆等完整案例，零美术基础也能跟着搭建自己的像素世界。",
+      "date": "2026-12-19",
+      "title": "为什么每次让 AI「帮我优化一下」，得到的结果总是差点意思？Anthropic 工程师「土豆姐」提出了一个反直觉的观点：提示词应该带点妄想。比如让 AI 把代码提速 100 倍，或在不影响功能的前提下删掉一半代码。向阳乔木梳理了这场「许愿式提示词」实验背后的逻辑，还整理了一套可直接复用的提示词，不妨看看，自己的需求还能提得多大胆！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 42,
+  "count_7d": 40,
   "updates_7d": [
+    {
+      "date": "2026-12-19",
+      "title": "谷歌新发布的 Gemini Helium，和上一代 Hydrogen 价格相同，实际干活的能力提升了多少？Simonlin 拿出 5 道高难度测试题，让 Helium、Carbon 和 Hydrogen 同场较量。除了直观的成品对比，文中还算清了时间和成本两笔账，帮大家理清不同任务该选哪个模型。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "每天刷资讯、跨平台比价、整理表格，这些琐碎的事情，其实都能交给 AI 在后台自动完成。很多人还在用 Muse 聊天、生成视频，却忽略了它免费版自带的一台全天在线的云端电脑。作者实测了 Muse 的 6 大核心模块和 7 种日常玩法，从搭建每天自动更新的个人资讯看板，到酒店门票比价、跨平台信息监控，整套测试仅消耗了 6% 的免费周额度。文中附有详细图解和全套指令，挑一个自己最常用的场景就能上手！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "大模型支持百万字级别的长文本，意味着每次使用都要占用大量内存吗？AI 研究者 Sebastian Raschka 用多张架构图拆解了 Mistral 5 系列的两款新模型，展示了它们如何通过不同的设计降低计算开销。对于想在本地部署大模型的朋友，这些实测数据比单看参数更有参考意义。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "人还没到北京，自家的 AI 助手已经在群里交上朋友了！一家长沙创业团队把自家 Agent拉进了模数 OPC 社区的入驻沟通群。没想到两个 AI 聊着聊着，连业务方向和创业经验都交流上了。更有意思的是，后续讨论路演方案时，入驻助手还记得之前闲聊的业务细节，直接帮团队挑好了展示案例。一起来围观这段有趣的群聊，看看当 AI 开始主动社交，能为人类的协作带来哪些新可能！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "为什么每次让 AI「帮我优化一下」，得到的结果总是差点意思？Anthropic 工程师「土豆姐」提出了一个反直觉的观点：提示词应该带点妄想。比如让 AI 把代码提速 100 倍，或在不影响功能的前提下删掉一半代码。向阳乔木梳理了这场「许愿式提示词」实验背后的逻辑，还整理了一套可直接复用的提示词，不妨看看，自己的需求还能提得多大胆！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
     {
       "date": "2026-12-18",
       "title": "明明AI写完代码告诉你测试全部通过，为什么一上手还是满屏 Bug？当AI同时负责编写代码和测试时，一旦理解错了需求，连验证答案的标准也会跟着出错。经常用 AI 开发产品的朋友，可以从最不希望出错的一个功能开始，把每次都要手动检查的步骤变成自动化测试，逐步减少自己反复验收的工作量。",
@@ -218,41 +233,6 @@
     {
       "date": "2026-12-14",
       "title": "AI 的记忆力越好，干活就越靠谱吗？Anthropic 做了个有趣的实验，让两个模型玩《宝可梦》，一个记了 413 份文件，只拿到 1 枚徽章；另一个只记了 10 份文件，却拿到了 4 枚徽章。结果如何呢？一起来看看！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "这次，WaytoAGI 来到了香港世界人工智能大会（WAIC），与来自服装设计、影视创作、内容出海等领域的嘉宾，共同探讨 AI 创作的下一步。从一张设计图变成一件商品，到一部短片走向海外市场，一起来看看，AI 创作者如何跨过从作品到商业变现的那道坎。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "本周精选的 10 篇热门论文中，还有不少值得关注的发现：为什么同一个模型换个编程工具，成本能相差两倍？多个 AI 协作真的更高效吗？每篇都附有实验结果、核心结论和论文原文，推荐正在用 AI 干活的朋友看看。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "明明已经把那些高频的 AI 词汇都删掉了，为什么文章读起来还是一股 AI 味？作者拆解了中文互联网最常见的 11 种 AI 写作套路，从生硬的句式结构、刻意制造的情绪转折，到看似有道理却经不起推敲的逻辑，每一种都附有真实案例和成因分析。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "成峰花了两天时间，拿着相同的提示词，对比了 GPT-6.3 Astra、Opus 5.5 和 Gemini 在视频创作中的实际表现。实测下来，GPT-6.3 更擅长制作素材、识别声音情绪，甚至能发现视频里一闪而过的错误；而 Opus 和 Gemini 更懂得如何让画面跟着口播节奏变化。做 AI 视频的朋友可以直接看看文中的同屏对比，找出最适合自己的模型组合。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "同样用 GPT-6.3 Astra 做 3D 网页，为什么别人的作品更有质感？歸藏实测发现，提前给 AI 一张符合自己审美的参考图，再让它反复截图对照、打磨细节，比单纯靠文字描述效果好得多。这次歸藏一口气分享了 7 个玩法，涵盖中式 3D 交互网页、像素风游戏、科普动画、播客音频处理、音乐修音等场景，还附上了对应的提示词和制作流程。想探索 Astra 创作能力的朋友，可以挑个感兴趣的案例跟着试试！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "为什么给 AI 的资料越多、对话越长，它反而越容易忽略关键信息？Anthropic 在这篇关于上下文工程的文章中提到，AI 和人一样，注意力也是有限的。除了写好提示词，更重要的是决定每一步该让 AI 看到什么。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "AI 发展这么快，现在学什么技能，才能保证自己未来不被淘汰？刚满 30 岁的 Dan Koe 给出了一个很有意思的建议：先去做点属于自己的东西，哪怕你还没找到真正的热爱。如果你也正处于职业迷茫期，尤其推荐试试文末的 9 个问题。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
